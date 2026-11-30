@@ -3,7 +3,7 @@
 Notice period: **60 working days**. CV to attach: `D:\reports\docx\sourav-lai-ats-cv-20261108-2258.docx` (has phone number).
 Full email drafts for each job: [emails.md](emails.md).
 
-**Status values:** `Drafted` (email written, not confirmed sent) · `Sent` · `Replied` · `Interview` · `Offer` · `Rejected` · `Skipped`.
+**Status values:** `Drafted` (email written, not confirmed sent) · `Sent` · `Replied` · `Assessment done` · `Interview` · `Offer` · `Rejected` · `Skipped`.
 Update the **Status** and **Sent on** columns as you go. Statuses below were set from our conversation; mark the ones you actually sent.
 
 | # | Company | Role | Location / Mode | Exp. asked | Apply to | Phone / WhatsApp | Status | Sent on | Notes |
@@ -36,6 +36,7 @@ Update the **Status** and **Sent on** columns as you go. Statuses below were set
 | 26 | Olympas LLC | Senior Full Stack Developer (Node.js & PHP) | Kalyan, Maharashtra, WFO, 3 PM–1 AM | 7–8 yrs | hrm@olympasllc.com | – | Skipped | | 3 yrs short; Node.js/React/TypeScript core stack not in CV. ERP fit only. |
 | 27 | Laravel (Laravel Cloud) | Solutions Engineer (pre-sales) | Likely US-based remote – check | – | Online application form | – | Drafted | | Not a dev role: customer-facing, trials, travel. US benefits suggest US-only – confirm location first. Cover letter + "Why Laravel" answer in emails.md. |
 | 28 | NetWeb Software | PHP Developer | Vadodara, WFO | 0–2 yrs | shraddha.soni@netweb.biz | – | Skipped | | Junior role (fresher pay), relocation, immediate joiners preferred. |
+| 29 | superrDev (via SuperrTalent, Naukri) | PHP and MySQL Developer | Not stated | – | Recruiter: Sudipta Senapati – sudipta@superrtalent.com (earlier sudiptamay03@gmail.com) | – | **Interview – Round 2** | 2026-11-24 | Applied on Naukri. Assessment done 24 Nov. Recruiter couldn't call (Naukri phone invalid) – sent +91 78650 42351 and CV. 2nd technical round 25 Nov 2026, 3–5 PM (Google Meet): to-do app task built with AI – submitted as to-do-application-sourav-lai.zip (no .env). Waiting for result. |
 
 ## Other activity
 
